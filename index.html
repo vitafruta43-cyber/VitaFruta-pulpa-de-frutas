@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pulpas VitaFruta</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f9fff6;
+    }
+    header {
+      background: linear-gradient(90deg, #28a745, #5dd061);
+      color: white;
+      text-align: center;
+      padding: 25px;
+    }
+    section {
+      padding: 40px;
+      max-width: 1200px;
+      margin: auto;
+    }
+    h2 {
+      color: #28a745;
+      text-align: center;
+    }
+    .productos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      margin-top: 20px;
+    }
+    .producto {
+      background: white;
+      border-radius: 10px;
+      padding: 15px;
+      text-align: center;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      transition: transform 0.2s;
+    }
+    .producto:hover {
+      transform: scale(1.05);
+    }
+    .producto img {
+      max-width: 100%;
+      border-radius: 10px;
+      height: 150px;
+      object-fit: cover;
+    }
+    .whatsapp {
+      display: inline-block;
+      background: #25D366;
+      color: white;
+      padding: 12px 25px;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+      transition: 0.2s;
+    }
+    .whatsapp:hover {
+      background: #1ebe5b;
+      transform: scale(1.05);
+    }
+    footer {
+      background: #28a745;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🍓 VitaFruta - Pulpas Naturales</h1>
+    <p>Pulpas de fruta 100% natural – 470 g a $3,000 c/u</p>
+  </header>
+
+  <section id="productos">
+    <h2>Nuestras Pulpas</h2>
+    <div class="productos">
+
+      <div class="producto">
+        <h3>Pulpa de Mango</h3>
+        <p>470 g – $3,000</p>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/9/90/Hapus_Mango.jpg" alt="Pulpa de mango">
+      </div>
+
+      <div class="producto">
+        <h3>Pulpa de Borojó</h3>
+        <p>470 g – $3,000</p>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/65/Borojoa_patinoi.jpg" alt="Pulpa de borojó">
+      </div>
+
+      <div class="producto">
+        <h3>Pulpa de Tomate de Árbol</h3>
+        <p>470 g – $3,000</p>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Tamarillo_2009.JPG" alt="Pulpa de tomate de árbol">
+      </div>
+
+      <div class="producto">
+        <h3>Pulpa de Maracuyá</h3>
+        <p>470 g – $3,000</p>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/7/75/Passiflora_edulis_var._flavicarpa2.jpg" alt="Pulpa de maracuyá">
+      </div>
+
+      <div class="producto">
+        <h3>Pulpa de Curuba</h3>
+        <p>470 g – $3,000</p>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/7/7d/Passiflora_tripartita_var._mollissima.jpg" alt="Pulpa de curuba">
+      </div>
+
+      <div class="producto">
+        <h3>Avena Caleña</h3>
+        <p>470 g – $3,000</p>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Avena_grains.jpg" alt="Avena caleña">
+      </div>
+
+      <div class="producto">
+        <h3>Pulpa de Piña</h3>
+        <p>470 g – $3,000</p>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/c/cb/Pineapple_and_cross_section.jpg" alt="Pulpa de piña">
+      </div>
+
+      <div class="producto">
+        <h3>Pulpa de Guanábana</h3>
+        <p>470 g – $3,000</p>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/1/16/Soursop.jpg" alt="Pulpa de guanábana">
+      </div>
+
+      <div class="producto">
+        <h3>Pulpa de Guayaba</h3>
+        <p>470 g – $3,000</p>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/c/c4/Guava_ID.jpg" alt="Pulpa de guayaba">
+      </div>
+
+      <div class="producto">
+        <h3>Pulpa de Mora</h3>
+        <p>470 g – $3,000</p>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/8/8c/Blackberries_%28Rubus_fruticosus%29.jpg" alt="Pulpa de mora">
+      </div>
+
+      <div class="producto">
+        <h3>Pulpa de Fresa</h3>
+        <p>470 g – $3,000</p>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/2/29/PerfectStrawberry.jpg" alt="Pulpa de fresa">
+      </div>
+
+      <div class="producto">
+        <h3>Pulpa Tropical</h3>
+        <p>470 g – $3,000</p>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/1/1d/Fruit_Salad.jpg" alt="Pulpa tropical">
+      </div>
+
+    </div>
+  </section>
+
+  <section id="contacto">
+    <h2>📩 Contáctanos</h2>
+    <p style="text-align:center;">Haz tus pedidos directamente por WhatsApp:</p>
+    <p style="text-align:center;">
+      <a class="whatsapp" href="https://wa.me/573001112233?text=Hola%20quiero%20hacer%20un%20pedido%20de%20pulpas%20naturales" target="_blank">
+        📱 Pedir por WhatsApp
+      </a>
+    </p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 VitaFruta - Pulpas Naturales</p>
+  </footer>
+
+</body>
+</html>
